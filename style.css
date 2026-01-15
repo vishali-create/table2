@@ -1,0 +1,61 @@
+body {
+    background-color: #2f2f2f;
+    font-family: Arial, sans-serif;
+}
+
+.schedule {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #eaeaea;
+}
+
+th {
+    background-color: #1f2933;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    height: 50px;
+    text-align: center;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+td:first-child {
+    background-color: #1f2933;
+    color: white;
+    font-weight: bold;
+}
+
+/* Course colors */
+.cs335 {
+    background-color: #2196f3;
+    color: white;
+}
+
+.cs426 {
+    background-color: #7e57c2;
+    color: white;
+}
+
+.md352 {
+    background-color: #4caf50;
+    color: white;
+}
+
+.md303 {
+    background-color: #455a64;
+    color: white;
+}
+
+.md313 {
+    background-color: #e53935;
+    color: white;
+}
+
+.cs240 {
+    background-color: #f9a825;
+    color: white;
+}
